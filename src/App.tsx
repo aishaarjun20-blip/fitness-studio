@@ -381,15 +381,15 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
           {/* Logo Brand */}
-          <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-brand-primary flex items-center justify-center glow-btn">
-              <Dumbbell className="w-6 h-6 text-white" />
+          <div className="flex items-center gap-2 sm:gap-3">
+            <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-brand-primary flex items-center justify-center glow-btn shrink-0">
+              <Dumbbell className="w-5 h-5 sm:w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="text-xl sm:text-2xl font-bold font-display tracking-tight text-white flex items-center gap-1.5">
-                FITNESS <span className="text-brand-primary font-black">ADDICTION</span> STUDIO
+              <span className="text-base min-[390px]:text-lg sm:text-xl md:text-2xl font-bold font-display tracking-tight text-white flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                FITNESS <span className="text-brand-primary font-black">ADDICTION</span> <span className="hidden min-[450px]:inline">STUDIO</span>
               </span>
-              <p className="text-[10px] sm:text-xs text-gray-400 font-mono tracking-widest uppercase">Phoolbagan • Kolkata</p>
+              <p className="text-[9px] sm:text-xs text-gray-400 font-mono tracking-widest uppercase">Phoolbagan • Kolkata</p>
             </div>
           </div>
 
@@ -415,10 +415,10 @@ export default function App() {
           </div>
 
           {/* Main CTA */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
             <a 
               href="tel:8697416184" 
-              className="p-2.5 rounded-xl border border-brand-border hover:border-brand-primary/50 text-gray-300 hover:text-brand-primary transition-colors duration-200"
+              className="hidden sm:flex p-2.5 rounded-xl border border-brand-border hover:border-brand-primary/50 text-gray-300 hover:text-brand-primary transition-colors duration-200"
               title="Call gym"
               id="header_call_btn"
             >
@@ -426,7 +426,7 @@ export default function App() {
             </a>
             <button
               onClick={() => triggerWhatsApp("Hi! I would like to inquire about joining the gym and current membership pricing plans.")}
-              className="bg-brand-accent hover:bg-emerald-600 text-brand-dark font-semibold px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer text-sm font-sans"
+              className="hidden md:flex bg-brand-accent hover:bg-emerald-600 text-brand-dark font-semibold px-4 py-2.5 rounded-xl items-center gap-2 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer text-sm font-sans"
               id="header_whatsapp_btn"
             >
               <MessageCircle className="w-4 h-4 fill-brand-dark" />
@@ -436,12 +436,12 @@ export default function App() {
             {/* 3 Line Bar Navigation Toggle */}
             <button
               onClick={() => setIsDrawerOpen(true)}
-              className="p-2.5 rounded-xl border border-brand-border bg-brand-card/80 hover:border-brand-primary/50 text-gray-200 hover:text-brand-primary transition-all duration-200 cursor-pointer flex items-center justify-center gap-2 font-sans text-xs font-semibold uppercase"
+              className="p-2 sm:p-2.5 rounded-xl border border-brand-border bg-brand-card/80 hover:border-brand-primary/50 text-gray-200 hover:text-brand-primary transition-all duration-200 cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 font-sans text-xs font-semibold uppercase"
               title="Open Navigation"
               id="header_menu_btn"
             >
               <Menu className="w-5 h-5" />
-              <span className="hidden md:inline">Menu</span>
+              <span className="hidden sm:inline">Menu</span>
             </button>
           </div>
 
@@ -482,7 +482,7 @@ export default function App() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold font-display tracking-tight text-white max-w-4xl leading-[1.1] mb-6"
+            className="text-3xl min-[360px]:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold font-display tracking-tight text-white max-w-4xl leading-[1.2] sm:leading-[1.1] mb-6"
           >
             DISCOVER THE POWER <br />
             OF A <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-orange-400 text-glow-primary">FITTER YOU</span>
@@ -755,7 +755,7 @@ export default function App() {
                   <label className="text-gray-300 text-sm font-semibold block mb-3">
                     Step 1: Choose Membership Duration
                   </label>
-                  <div className="grid grid-cols-4 gap-2.5">
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                     {[1, 3, 6, 12].map((months) => {
                       let discountText = '';
                       if (months === 3) discountText = '10% OFF';
@@ -1278,7 +1278,7 @@ export default function App() {
             />
 
             {/* Drawer body container sliding in from the right */}
-            <div className="absolute inset-y-0 right-0 max-w-full flex pl-10">
+            <div className="absolute inset-y-0 right-0 max-w-full flex sm:pl-10 pl-0">
               <motion.div
                 initial={{ x: '100%' }}
                 animate={{ x: 0 }}
@@ -1288,11 +1288,11 @@ export default function App() {
               >
                 {/* Header section with branding & close button */}
                 <div className="p-6 border-b border-brand-border flex items-center justify-between">
-                  <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-brand-primary flex items-center justify-center">
+                  <div className="flex items-center gap-2 sm:gap-2.5">
+                    <div className="w-8 h-8 rounded-lg bg-brand-primary flex items-center justify-center shrink-0">
                       <Dumbbell className="w-4.5 h-4.5 text-white" />
                     </div>
-                    <span className="font-bold text-base font-display text-white">
+                    <span className="font-bold text-xs min-[360px]:text-sm sm:text-base font-display text-white whitespace-nowrap">
                       FITNESS ADDICTION <span className="text-brand-primary">MENU</span>
                     </span>
                   </div>
@@ -1547,7 +1547,7 @@ export default function App() {
       </footer>
 
       {/* 10. Persistent Pulsing WhatsApp Floating Button */}
-      <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+      <div className="fixed bottom-24 right-6 md:bottom-6 md:right-6 z-40 flex flex-col items-end gap-3">
         
         {/* Floating helper speech bubble */}
         <div className="hidden sm:block bg-brand-card/90 border border-brand-border text-white px-4 py-2 rounded-2xl text-xs font-bold shadow-2xl backdrop-blur-md glow-btn max-w-xs transition-all pointer-events-none mb-1">
