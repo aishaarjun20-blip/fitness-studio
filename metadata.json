@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Addiction Studio",
+  "description": "Premium responsive page for our fitness center in Beleghata, Kolkata. View services, hours, membership plans, and easily inquire or sign up via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

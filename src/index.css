@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-primary: #FF5E00;
+  --color-brand-primary-hover: #E05300;
+  --color-brand-dark: #0B0B0C;
+  --color-brand-card: #131316;
+  --color-brand-border: #222227;
+  --color-brand-accent: #25D366;
+}
+
+body {
+  background-color: #0B0B0C;
+  color: #F3F4F6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Performance custom class for ambient neon glows */
+.text-glow-primary {
+  text-shadow: 0 0 20px rgba(255, 94, 0, 0.35);
+}
+
+.glow-btn {
+  box-shadow: 0 4px 20px rgba(255, 94, 0, 0.25);
+}
+
+.glow-whatsapp {
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
+}
+
+/* Custom scrollbar for desktop browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #222227;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5E00;
+}
